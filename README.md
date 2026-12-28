@@ -58,8 +58,8 @@ Suite completa de control de iluminación RGB reactiva al audio del sistema en t
 
 Si **FrecuencyRGBEffect** le dio vida a tu setup con iluminación reactiva al audio, apoya el desarrollo con una donación:
 
-- ☕ **Ko-fi**: `https://ko-fi.com/TU_USUARIO` *(reemplaza con tu enlace)*
-- 💳 **PayPal**: `https://paypal.me/TU_USUARIO` *(reemplaza con tu enlace)*
+- [![Donar con PayPal](https://img.shields.io/badge/PayPal-Donar%20con%20PayPal-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=EJV2WGUVFABBU)
+- 💳 **Enlace directo de PayPal**: [Apoyar con una donación](https://www.paypal.com/donate/?hosted_button_id=EJV2WGUVFABBU)
 - ⭐ **GitHub**: ¡Deja una estrella en el repositorio!
 
 ---
