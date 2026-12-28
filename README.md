@@ -6,7 +6,7 @@
 ![Version](https://img.shields.io/badge/Version-1.0.0-2ea44f)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
-Suite de control de iluminación RGB reactiva al audio del sistema en tiempo real, centrada en el ejecutable principal para PC (**`FrecuencyRGBEffect.exe`**) y su utilidad nativa de captura de audio de baja latencia (**`proc_audio.exe`**).
+Suite de control de iluminación RGB reactiva al audio del sistema en tiempo real para Windows (**`FrecuencyRGBEffect.exe`**).
 
 ---
 
@@ -14,15 +14,15 @@ Suite de control de iluminación RGB reactiva al audio del sistema en tiempo rea
 
 - **Iluminación RGB sin sincronización de audio:** Permite que tiras y dispositivos LED compatibles reaccionen en tiempo real a las frecuencias de audio del sistema sin depender de suites pesadas.
 - **Software ligero y standalone:** Ejecutable directo para Windows (`FrecuencyRGBEffect.exe`) listo para usar sin configuraciones complejas.
-- **Baja latencia en captura de audio:** Incluye `proc_audio.exe` para analizar el audio de Windows con mínimo impacto en el rendimiento.
+- **Baja latencia en captura de audio:** Analiza el audio de Windows en tiempo real con mínimo impacto en el rendimiento.
 
 ---
 
 ## ✨ Características Principales
 
-- **`FrecuencyRGBEffect.exe`**: Ejecutable principal standalone (empaquetado con PyInstaller) para efectos RGB sincronizados por frecuencia de audio en tiempo real.
-- **`proc_audio.exe` (`proc_audio.cs`)**: Utilidad nativa ultra-ligera en C# para captura y análisis de audio de baja latencia en Windows.
-- **Código fuente abierto**: `led_panel.py`, `scan.py`, `inspect_device.py`, `test_color.py` y `config.json`.
+- **`FrecuencyRGBEffect.exe`**: Ejecutable principal standalone para efectos RGB sincronizados por frecuencia de audio en tiempo real.
+- **`proc_audio.cs`**: Código fuente de la captura de audio interna de baja latencia.
+- **Código fuente**: `led_panel.py`, `scan.py`, `inspect_device.py`, `test_color.py` y `config.json`.
 
 ---
 
@@ -32,7 +32,7 @@ Suite de control de iluminación RGB reactiva al audio del sistema en tiempo rea
 | Componente | Requisito |
 | :--- | :--- |
 | **Sistema Operativo** | Windows 10 / Windows 11 (x64) |
-| **Runtime** | **.NET Framework 4.7.2+** (para `proc_audio.exe`) |
+| **Runtime** | **.NET Framework 4.7.2+** (incluido en Windows 10/11) |
 | **Hardware** | Dispositivo LED RGB compatible (USB / Bluetooth según tu controlador) |
 | **Audio** | Dispositivo de salida de audio activo en Windows |
 | **Permisos** | Usuario estándar |
@@ -56,7 +56,7 @@ Suite de control de iluminación RGB reactiva al audio del sistema en tiempo rea
 ## 🗂️ Control de Versiones (Changelog)
 
 ### `v1.0.0` (2026-12-28)
-- Lanzamiento inicial de `FrecuencyRGBEffect.exe` y utilidad de audio `proc_audio.exe`.
+- Lanzamiento inicial de `FrecuencyRGBEffect.exe`.
 
 ---
 
