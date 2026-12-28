@@ -10,6 +10,14 @@ Suite completa de control de iluminación RGB reactiva al audio del sistema en t
 
 ---
 
+## 🎯 ¿Qué problemas soluciona?
+
+- **Iluminación RGB sin sincronización de audio:** Permite que dispositivos **MohuanLED** reaccionen en tiempo real a las frecuencias de audio del sistema sin depender de suites pesadas.
+- **Control multiplataforma:** Unifica el manejo de los LEDs en PC (`FrecuencyRGBEffect.exe` / `MohuanLED_Studio.exe`) y Android (`MohuanLED_Studio.apk`).
+- **Baja latencia en captura de audio:** Incluye `proc_audio.exe` para analizar el audio de Windows con mínimo impacto en el rendimiento.
+
+---
+
 ## ✨ Características Principales
 
 - **`FrecuencyRGBEffect.exe`**: Ejecutable principal standalone (empaquetado con PyInstaller) para efectos RGB sincronizados por frecuencia de audio en tiempo real.
